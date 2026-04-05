@@ -1,0 +1,54 @@
+/* 🌍 GLOBAL RESET */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  font-family: system-ui, sans-serif;
+}
+
+/* 📱 RESPONSIVE CONTAINER */
+.app-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: clamp(10px, 3vw, 25px);
+}
+
+/* 📊 GRID SYSTEM (AUTO RESPONSIVE) */
+.responsive-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+}
+
+/* 🧱 CARD SYSTEM */
+.responsive-card {
+  padding: clamp(12px, 2vw, 20px);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* 🔠 TEXT SCALING */
+.responsive-heading {
+  font-size: clamp(20px, 4vw, 32px);
+}
+
+.responsive-subheading {
+  font-size: clamp(16px, 2.5vw, 22px);
+}
+
+/* 📊 CHART FIX */
+.chart-container {
+  width: 100%;
+  height: 250px;
+}
+
+/* 📱 MOBILE FIXES */
+@media (max-width: 600px) {
+  .chart-container {
+    height: 200px;
+  }
+}
